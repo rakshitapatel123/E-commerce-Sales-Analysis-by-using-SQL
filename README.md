@@ -1,156 +1,163 @@
-# 🛒 E-Commerce Sales Analysis Using SQL
+# 🛒 E-commerce Sales Analysis Using SQL
 
 ## 📌 Project Overview
+This project focuses on analyzing e-commerce sales data using MySQL to identify business insights related to revenue, products, customers, countries, and monthly sales trends.
 
-The **E-Commerce Sales Analysis** project focuses on analyzing online sales transaction data using SQL to identify business trends, customer purchasing behaviour, product performance, and revenue patterns.
+The project uses SQL queries to explore transaction data, calculate revenue, identify top-performing products, and understand customer purchasing behavior.
 
-The project uses MySQL to perform data cleaning, data manipulation, and business analysis to generate meaningful insights that support better business decisions.
-
-## 🎯 Project Objectives
-
+## 🎯 Project Objective
 - Analyze overall e-commerce sales performance.
-- Identify top-selling products and categories.
-- Understand customer purchasing behaviour.
-- Analyze monthly and yearly revenue trends.
-- Identify high-revenue cities and regions.
-- Evaluate popular payment methods.
-- Generate actionable business insights.
+- Identify top-selling products.
+- Find high-value customers.
+- Analyze country-wise revenue.
+- Understand monthly sales trends.
+- Generate meaningful business insights using SQL.
+
+## 📊 Dataset
+**Dataset Name:** Online Retail Dataset
+
+**Source:** UCI Machine Learning Repository
+
+Dataset Link: https://archive.ics.uci.edu/dataset/352/online+retail
+
+### Dataset Features
+| Column | Description |
+|---|---|
+| InvoiceNo | Invoice number |
+| StockCode | Product code |
+| Description | Product description |
+| Quantity | Number of products purchased |
+| InvoiceDate | Transaction date |
+| UnitPrice | Price per unit |
+| CustomerID | Unique customer ID |
+| Country | Customer's country |
 
 ## 🛠️ Tools & Technologies
+- MySQL Community Server
+- MySQL Workbench
+- SQL
+- CSV Dataset
+- GitHub
 
-- **Database:** MySQL
-- **SQL Tool:** MySQL Workbench
-- **Language:** SQL
-- **Dataset:** E-Commerce Sales Dataset
-- **Version Control:** Git & GitHub
+## 🗄️ Database Structure
+
+Database Name: `ecommerce`
+
+Table Name: `sales`
+
+```sql
+CREATE DATABASE ecommerce;
+
+USE ecommerce;
+
+CREATE TABLE sales (
+    InvoiceNo VARCHAR(20),
+    StockCode VARCHAR(20),
+    Description VARCHAR(255),
+    Quantity INT,
+    InvoiceDate DATETIME,
+    UnitPrice DECIMAL(10,2),
+    CustomerID INT,
+    Country VARCHAR(100)
+);
+```
+
+## 🔍 SQL Analysis Performed
+
+### 1. Revenue Analysis
+- Calculate total revenue.
+- Analyze monthly revenue.
+- Identify revenue trends.
+
+### 2. Product Analysis
+- Find the top 10 best-selling products.
+- Calculate total quantity sold.
+- Identify popular products.
+
+### 3. Customer Analysis
+- Identify top 10 customers by spending.
+- Analyze customer purchasing behavior.
+- Calculate customer-wise revenue.
+
+### 4. Country Analysis
+- Calculate country-wise revenue.
+- Identify the highest-revenue countries.
+- Compare sales performance across countries.
+
+### 5. Advanced SQL Analysis
+- INNER JOIN and LEFT JOIN.
+- GROUP BY and HAVING.
+- Common Table Expressions (CTEs).
+- Subqueries.
+- RANK() and ROW_NUMBER() window functions.
+
+## 📈 Key Business Questions
+1. What is the total revenue generated?
+2. Which products sell the most?
+3. Which country generates the highest revenue?
+4. What are the monthly sales trends?
+5. Who are the top 10 customers?
+6. Which products generate the highest revenue?
+7. How many unique customers have purchased?
+8. What is the average order value?
+9. Which month has the highest sales?
+10. Which customers contribute the most revenue?
+
+## 💡 Expected Business Insights
+- Identification of high-performing products.
+- Understanding of customer purchasing patterns.
+- Identification of profitable markets.
+- Analysis of monthly revenue growth.
+- Better understanding of overall sales performance.
 
 ## 📂 Project Structure
 
 ```text
-E-Commerce-Sales-Analysis/
+Ecommerce-Sales-Analysis-SQL/
 │
 ├── Dataset/
-│   └── ecommerce_sales.csv
+│   └── online_retail.csv
 │
 ├── SQL/
-│   ├── 01_Create_Database.sql
-│   ├── 02_Data_Exploration.sql
-│   ├── 03_Data_Cleaning.sql
-│   ├── 04_Basic_Analysis.sql
-│   ├── 05_Intermediate_Analysis.sql
-│   └── 06_Advanced_Analysis.sql
+│   └── ecommerce_analysis.sql
 │
-├── Insights/
-│   └── Business_Insights.md
+├── Screenshots/
+│   └── query_results.png
 │
 └── README.md
 ```
 
-## 📊 Dataset Description
+## 🚀 Project Workflow
 
-The dataset contains e-commerce sales transaction details.
+1. Download the Online Retail dataset.
+2. Clean and prepare the CSV data.
+3. Create the database in MySQL.
+4. Create the sales table.
+5. Import the CSV dataset into MySQL.
+6. Execute basic SQL queries.
+7. Perform advanced SQL analysis.
+8. Analyze query results and extract business insights.
+9. Document the findings.
 
-| Column Name | Description |
-|---|---|
-| Order_ID | Unique order identifier |
-| Order_Date | Date of purchase |
-| Customer_ID | Unique customer identifier |
-| Customer_Name | Customer name |
-| Product_ID | Unique product identifier |
-| Product_Name | Name of the product |
-| Category | Product category |
-| Quantity | Number of products purchased |
-| Price | Product price |
-| Discount | Discount amount |
-| Payment_Mode | Payment method |
-| City | Customer city |
-| State | Customer state |
-
-*Note: Actual columns may vary depending on the dataset used.*
-
-## 🔍 SQL Concepts Used
-
-### 1. Basic SQL
-- SELECT
-- WHERE
-- DISTINCT
-- ORDER BY
-- LIMIT
-- COUNT()
-- SUM()
-- AVG()
-
-### 2. Intermediate SQL
-- GROUP BY
-- HAVING
-- CASE WHEN
-- INNER JOIN
-- LEFT JOIN
-- Subqueries
-
-### 3. Advanced SQL
-- Common Table Expressions (CTEs)
-- Window Functions
-- RANK()
-- DENSE_RANK()
-- ROW_NUMBER()
-- Views
-- Aggregate Functions
-
-## 📈 Business Analysis
-
-The following business questions are explored:
-
-1. What is the total revenue generated?
-2. How many orders were placed?
-3. Which product generates the highest revenue?
-4. Which category has the highest sales?
-5. Who are the top 10 customers by spending?
-6. Which city generates maximum revenue?
-7. Which payment method is most popular?
-8. What is the average order value?
-9. Which products have the lowest sales?
-10. What are the monthly sales trends?
-
-## 💡 Expected Business Insights
-
-The analysis aims to identify:
-
-- Overall sales and revenue performance.
-- Best-selling products and profitable categories.
-- High-value customers.
-- Monthly and seasonal sales patterns.
-- Regional sales performance.
-- Customer payment preferences.
-- Opportunities for improving business performance.
-
-## ⚙️ Project Workflow
-
-1. Dataset Collection – Collect e-commerce sales transaction data.
-2. Database Creation – Create a database using MySQL.
-3. Data Import – Import CSV data into MySQL Workbench.
-4. Data Exploration – Understand the dataset structure.
-5. Data Cleaning – Handle missing values and duplicate records.
-6. SQL Analysis – Perform basic, intermediate, and advanced queries.
-7. Business Insights – Identify trends and meaningful patterns.
-8. Documentation – Document queries and analysis results.
-
-## 🚀 Key Learning Outcomes
-
-- Improved practical SQL skills.
-- Hands-on experience with MySQL.
-- Understanding of relational databases.
-- Experience in data cleaning and transformation.
-- Ability to analyze real-world business data.
-- Improved analytical and problem-solving skills.
+## 📚 Skills Demonstrated
+- SQL Data Analysis
+- Data Cleaning
+- Data Aggregation
+- Database Management
+- Business Analysis
+- Revenue Analysis
+- Customer Segmentation
+- Advanced SQL Queries
 
 ## 👩‍💻 Author
 
 **Rakshita Patel**
 
-- GitHub: [rakshitapatel123](https://github.com/rakshitapatel123)
-- LinkedIn: [Rakshita Patel](https://www.linkedin.com/in/rakshita-patel-805827328/)
+Computer Science Engineering Student | Aspiring Data Analyst
 
----
+- GitHub: https://github.com/rakshitapatel123
+- LinkedIn: https://www.linkedin.com/in/rakshita-patel-805827328/
 
-⭐ If you find this project useful, consider giving this repository a star!
+## ⭐ Conclusion
+
+This project demonstrates how SQL can be used to analyze real-world e-commerce transactions and transform raw sales data into meaningful business insights. It provides practical experience in database management, data analysis, and business problem-solving.
