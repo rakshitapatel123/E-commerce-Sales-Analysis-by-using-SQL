@@ -84,49 +84,6 @@ CREATE TABLE sales (
 - Identify the highest-revenue countries.
 - Compare sales performance across countries.
 
-### 5. Advanced SQL Analysis
-- INNER JOIN and LEFT JOIN.
-- GROUP BY and HAVING.
-- Common Table Expressions (CTEs).
-- Subqueries.
-- RANK() and ROW_NUMBER() window functions.
-
-## 📈 Key Business Questions
-1. What is the total revenue generated?
-2. Which products sell the most?
-3. Which country generates the highest revenue?
-4. What are the monthly sales trends?
-5. Who are the top 10 customers?
-6. Which products generate the highest revenue?
-7. How many unique customers have purchased?
-8. What is the average order value?
-9. Which month has the highest sales?
-10. Which customers contribute the most revenue?
-
-## 💡 Expected Business Insights
-- Identification of high-performing products.
-- Understanding of customer purchasing patterns.
-- Identification of profitable markets.
-- Analysis of monthly revenue growth.
-- Better understanding of overall sales performance.
-
-## 📂 Project Structure
-
-```text
-Ecommerce-Sales-Analysis-SQL/
-│
-├── Dataset/
-│   └── online_retail.csv
-│
-├── SQL/
-│   └── ecommerce_analysis.sql
-│
-├── Screenshots/
-│   └── query_results.png
-│
-└── README.md
-```
-
 ## 🚀 Project Workflow
 
 1. Download the Online Retail dataset.
@@ -135,9 +92,6 @@ Ecommerce-Sales-Analysis-SQL/
 4. Create the sales table.
 5. Import the CSV dataset into MySQL.
 6. Execute basic SQL queries.
-7. Perform advanced SQL analysis.
-8. Analyze query results and extract business insights.
-9. Document the findings.
 
 ## 📚 Skills Demonstrated
 - SQL Data Analysis
